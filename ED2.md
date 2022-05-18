@@ -4,7 +4,6 @@
 |SL.NO.| Functions from users perspective| Functions from designer|
 |------|---------------------------------|------------------------|
 |01| Turn on and off. | Indicate the time is on/off.
-
 |02| Start the clock. | Show timing.
 |03|   | Display hour.
 |04|   | Display mins.
